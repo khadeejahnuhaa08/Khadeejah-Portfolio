@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khadeejah Nuhaa | Biotech Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loading-dna">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="loading-text">Sequencing Data...</div>
+    <div class="loading-progress">
+      <div class="loading-progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Particles Canvas -->
+  <div id="particles-canvas"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span><div class="nav-logo-icon"><i class="fa-solid fa-dna"></i></div> Nuhaa .</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" class="active">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact" class="nav-cta">Contact <i class="fa-solid fa-arrow-right" style="margin-left:5px; font-size:0.8rem;"></i></a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-container">
+      <div class="hero-left reveal">
+        <div class="hero-badge" style="display: inline-flex; align-items: center; gap: 8px; font-weight:600; font-size:0.75rem;"><div class="hero-badge-dot" style="width:6px;height:6px;border-radius:50%;background:var(--emerald-400);box-shadow:0 0 8px var(--emerald-400);"></div> Available for Research Internships & Placements</div>
+        <h1 class="hero-name" style="margin-top:1rem; margin-bottom:1.5rem;">
+          <span class="first-name">Khadeejah</span><br>
+          <span class="last-name" style="color:var(--emerald-400); background:none; -webkit-text-fill-color:var(--emerald-400);">Nuhaa</span>
+        </h1>
+        <div class="hero-role-container" style="margin-bottom:1.5rem;">
+          <span class="hero-role-prefix">I am a</span>
+          <span class="hero-role" id="typing-role" style="color:var(--teal-400);">Healthcare Innovator</span>
+        </div>
+        <p class="hero-tagline" style="margin-bottom:2rem; font-size:1.1rem; color:rgba(255,255,255,0.7); max-width:500px;">
+          B.Tech Biotechnology student at Rajalakshmi Engineering College, bridging <strong style="color:white;">laboratory research</strong> and <strong style="color:white;">computational biology</strong> to drive innovations in personalized medicine and healthcare diagnostics.
+        </p>
+        <div class="hero-stats" style="border:none; padding:0; margin-bottom:2rem;">
+          <div class="hero-stat" style="align-items:flex-start;"><span class="hero-stat-number counter" data-target="1" style="display:flex; align-items:center; gap:5px;">1 <i class="fa-solid fa-file-alt" style="font-size:1rem; color:var(--emerald-400);"></i></span><span class="hero-stat-label">PUBLICATION</span></div>
+          <div class="hero-stat" style="align-items:flex-start;"><span class="hero-stat-number counter" data-target="4" style="display:flex; align-items:center; gap:5px;">4 <i class="fa-solid fa-flask" style="font-size:1rem; color:var(--emerald-400);"></i></span><span class="hero-stat-label">PROJECTS</span></div>
+          <div class="hero-stat" style="align-items:flex-start;"><span class="hero-stat-number counter" data-target="3" style="display:flex; align-items:center; gap:5px;">3 <i class="fa-solid fa-trophy" style="font-size:1rem; color:var(--emerald-400);"></i></span><span class="hero-stat-label">INTERNSHIPS</span></div>
+          <div class="hero-stat" style="align-items:flex-start;"><span class="hero-stat-number counter" data-target="4" style="display:flex; align-items:center; gap:5px;">4 <i class="fa-solid fa-certificate" style="font-size:1rem; color:var(--emerald-400);"></i></span><span class="hero-stat-label">AWARDS</span></div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary" style="background:var(--emerald-600);"><i class="fa-solid fa-rocket"></i> View Research</a>
+          <a href="#contact" class="btn-secondary" style="border-color:rgba(255,255,255,0.1); color:white;"><i class="fa-solid fa-message"></i> Let's Connect</a>
+          <a href="http://www.linkedin.com/in/khadeejahnuhaa" target="_blank" class="btn-secondary" style="border-color:rgba(255,255,255,0.1); color:white; padding:0.9rem 1.2rem;"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-right" data-delay="300">
+        <div class="hero-photo-wrapper">
+          <div class="photo-ring"></div>
+          <div class="photo-ring-inner"></div>
+          
+          <div class="hero-photo">
+            <img src="profile.jpg" alt="Khadeejah Nuhaa" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600'">
+          </div>
+
+          <!-- Cards -->
+          <div class="hero-profile-card" style="bottom: -10px; left: -20px;">
+            <div class="profile-card-top">
+              <div class="profile-card-dot" style="background:var(--emerald-400);"></div>
+              <span class="profile-card-status" style="color:var(--emerald-400);">Open to Opportunities</span>
+            </div>
+            <div class="profile-card-name" style="font-size:0.9rem;">Khadeejah Nuhaa</div>
+            <div class="profile-card-role" style="font-size:0.75rem;">B.Tech Biotechnology • 3rd Year</div>
+          </div>
+
+          <div class="hero-institution-card" style="top: 20px; right: -60px; padding: 1.2rem;">
+            <div class="institution-card-label" style="display:flex; align-items:center; gap:5px; color:#facc15;"><i class="fa-solid fa-graduation-cap"></i> INSTITUTION</div>
+            <div class="institution-card-name" style="font-size:0.85rem; max-width:150px; line-height:1.4;">Rajalakshmi Engineering College, Chennai</div>
+          </div>
+        </div>
+
+        <svg class="dna-decoration" viewBox="0 0 100 400" preserveAspectRatio="none">
+          <path d="M50 0 Q100 50 50 100 Q0 150 50 200 Q100 250 50 300 Q0 350 50 400" fill="none" stroke="rgba(16, 185, 129, 0.3)" stroke-width="2" stroke-dasharray="5,5"/>
+          <path d="M50 0 Q0 50 50 100 Q100 150 50 200 Q0 250 50 300 Q100 350 50 400" fill="none" stroke="rgba(45, 212, 191, 0.3)" stroke-width="2" stroke-dasharray="5,5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-header reveal" style="text-align: left; margin-bottom: 3rem;">
+        <div class="section-badge">ABOUT ME</div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-content reveal-left">
+          <h2 class="section-title" style="margin-bottom: 2rem;">Where <span class="gradient-text">Biology</span> Meets <br>Computation</h2>
+          <p class="about-description">
+            I'm <strong>Khadeejah Nuhaa</strong>, a passionate Biotechnology undergraduate at Rajalakshmi Engineering College, driven by a deep curiosity about how life works at the molecular level — and how technology can help us understand and improve it.
+          </p>
+          <p class="about-description">
+            My journey spans both the <strong>wet lab</strong> — where I've worked with DNA isolation, PCR, Sanger sequencing, and antibiotic isolation from marine microflora — and the <strong>computational world</strong>, where I'm building ML models for drug-microbiome interaction prediction.
+          </p>
+          <p class="about-description" style="margin-bottom: 2rem;">
+            At just the midpoint of my B.Tech, I've already published a peer-reviewed research paper, presented a scientific poster at a national conference, and been shortlisted in Smart India Hackathon. My goal is to pursue higher studies and research in Bioinformatics or Computational Biology, contributing to the future of precision medicine.
+          </p>
+          <div class="about-languages" style="background:none; border:none; padding:0;">
+            <div class="about-languages-label" style="color:var(--emerald-400); margin-bottom:1rem;">RESEARCH INTERESTS</div>
+            <div class="language-chips" style="gap:0.8rem;">
+              <span class="interest-tag"><i class="fa-solid fa-dna" style="color:#f87171; margin-right:5px;"></i> Computational Biology</span>
+              <span class="interest-tag"><i class="fa-solid fa-pills" style="color:#fb923c; margin-right:5px;"></i> Drug Discovery</span>
+              <span class="interest-tag"><i class="fa-solid fa-bacteria" style="color:#a3e635; margin-right:5px;"></i> Microbiology</span>
+              <span class="interest-tag"><i class="fa-solid fa-network-wired" style="color:#60a5fa; margin-right:5px;"></i> Bioinformatics</span>
+              <span class="interest-tag"><i class="fa-solid fa-brain" style="color:#f472b6; margin-right:5px;"></i> Machine Learning in Healthcare</span>
+              <span class="interest-tag"><i class="fa-solid fa-leaf" style="color:#4ade80; margin-right:5px;"></i> Natural Products</span>
+              <span class="interest-tag"><i class="fa-solid fa-microscope" style="color:#a78bfa; margin-right:5px;"></i> Molecular Biology</span>
+              <span class="interest-tag"><i class="fa-solid fa-flask" style="color:#2dd4bf; margin-right:5px;"></i> Cosmetic Science</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-photo-column reveal-right" style="justify-content: flex-end;">
+          <div class="about-photo-frame" style="width: 320px;">
+            <div class="about-photo-accent"></div>
+            <div class="about-photo" style="height: 400px;">
+              <img src="profile.jpg" alt="Profile">
+            </div>
+            <div class="about-photo-badge" style="top: 30px; left: -30px; padding: 0.8rem 1.2rem;">
+              <div class="about-photo-badge-number" style="font-size:1.4rem;">2022</div>
+              <div class="about-photo-badge-text">PUBLISHED</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <div class="section-badge">EDUCATION</div>
+        <h2 class="section-title">Academic <span class="gradient-text">Foundation</span></h2>
+        <p class="section-subtitle">Building a rigorous scientific foundation at one of Tamil Nadu's premier engineering institutions.</p>
+      </div>
+
+      <div class="glass-card education-card reveal" style="max-width:850px; padding:3rem;">
+        <div class="edu-header">
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <h3 class="edu-title" style="font-size:1.8rem;">Bachelor of Technology</h3>
+            <div class="edu-institution" style="font-size:1.1rem; color:var(--emerald-400);">Biotechnology Engineering</div>
+            <div style="color:rgba(255,255,255,0.7); font-size:0.9rem; margin-top:0.3rem;">Rajalakshmi Engineering College (REC), Chennai</div>
+            <div class="edu-duration" style="margin-top:1rem;"><i class="fa-regular fa-calendar"></i> 2023 - 2027 &nbsp;|&nbsp; <span style="color:white;">On-Going</span></div>
+          </div>
+        </div>
+        
+        <div class="edu-divider" style="margin: 2rem 0;"></div>
+        
+        <div class="edu-highlights" style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+          <div class="edu-highlight-item" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); border-radius:12px; padding:1rem;">
+            <i class="fa-solid fa-trophy edu-highlight-icon" style="color:#fbbf24;"></i>
+            <span class="edu-highlight-text" style="color:white; font-weight:500;">Top 9 Department Project &nbsp;<span style="color:rgba(255,255,255,0.6); font-weight:400;">ML Drug Microbiome Model</span></span>
+          </div>
+          <div class="edu-highlight-item" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); border-radius:12px; padding:1rem;">
+            <i class="fa-solid fa-file-alt edu-highlight-icon" style="color:white;"></i>
+            <span class="edu-highlight-text" style="color:white; font-weight:500;">Published peer reviewed research paper during undergraduate studies</span>
+          </div>
+          <div class="edu-highlight-item" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); border-radius:12px; padding:1rem;">
+            <i class="fa-solid fa-rocket edu-highlight-icon" style="color:#60a5fa;"></i>
+            <span class="edu-highlight-text" style="color:white; font-weight:500;">Smart India Hackathon Top 45 in REC</span>
+          </div>
+          <div class="edu-highlight-item" style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); border-radius:12px; padding:1rem;">
+            <i class="fa-solid fa-microphone edu-highlight-icon" style="color:#9ca3af;"></i>
+            <span class="edu-highlight-text" style="color:white; font-weight:500;">National Conference Poster Presentation at SRM University</span>
+          </div>
+        </div>
+
+        <div class="coursework-section" style="margin-top: 2.5rem;">
+          <div class="coursework-label">RELEVANT COURSEWORK</div>
+          <div class="coursework-tags" style="gap:0.8rem;">
+            <span class="coursework-tag">Molecular Biology</span>
+            <span class="coursework-tag">Microbiology</span>
+            <span class="coursework-tag">Biochemistry</span>
+            <span class="coursework-tag">Bioinformatics</span>
+            <span class="coursework-tag">Genetic Engineering</span>
+            <span class="coursework-tag">Immunology</span>
+            <span class="coursework-tag">Cell Biology</span>
+            <span class="coursework-tag">Bioprocess Technology</span>
+            <span class="coursework-tag">Biostatistics</span>
+            <span class="coursework-tag">Drug Discovery</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Profile Section -->
+  <section id="research">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Research <span class="gradient-text">Profile</span></h2>
+        <p class="section-subtitle">Dedicated to bridging laboratory science and computational tools to solve real-world healthcare challenges.</p>
+      </div>
+
+      <div class="hero-stats" style="justify-content:center; border:none; margin-bottom:4rem; gap:3rem;">
+        <div class="hero-stat" style="align-items:center;"><span class="hero-stat-number counter" data-target="1" style="font-size:2.5rem;">0</span><span class="hero-stat-label">PUBLICATION</span></div>
+        <div class="hero-stat" style="align-items:center;"><span class="hero-stat-number counter" data-target="4" style="font-size:2.5rem;">0</span><span class="hero-stat-label">ACTIVE PROJECTS</span></div>
+        <div class="hero-stat" style="align-items:center;"><span class="hero-stat-number counter" data-target="1" style="font-size:2.5rem;">0</span><span class="hero-stat-label">CONFERENCE POSTER</span></div>
+        <div class="hero-stat" style="align-items:center;"><span class="hero-stat-number counter" data-target="2" style="font-size:2.5rem;">0</span><span class="hero-stat-label">HACKATHON SHORTLISTS</span></div>
+      </div>
+
+      <div class="projects-grid">
+        <div class="glass-card project-card reveal">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-dna" style="color:#fbbf24; font-size:1.8rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Computational Biology & Bioinformatics</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Developing machine learning models to predict drug-microbiome interactions using Python. Applying bioinformatics tools to understand complex biological systems and advance personalized medicine approaches.</p>
+        </div>
+        
+        <div class="glass-card project-card reveal" data-delay="100">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-bacteria" style="color:#60a5fa; font-size:1.8rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Marine Microbiology & Antibiotic Discovery</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Published research on isolation of novel antibiotics from marine microflora in the International Journal of Research in Engineering, Science and Management (IJRESM, 2022). Addressing the global antimicrobial resistance crisis.</p>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="200">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-leaf" style="color:#4ade80; font-size:1.8rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Natural Products & Cosmetic Science</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Researching the formulation and development of cosmetics from Raphanus Sativus leaves. Presented findings at the National Conference on Cosmetics & Cosmeceuticals at SRM University.</p>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="300">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-robot" style="color:#cbd5e1; font-size:1.8rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Machine Learning for Healthcare</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Applying introductory ML techniques using Python to solve biological problems. Focused on implementing algorithms that can aid in diagnostics, treatment planning, and analyzing medical data.</p>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="400">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-microscope" style="color:white; font-size:1.8rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Molecular Biology Techniques</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Hands-on training in DNA/plasmid isolation, PCR, primer designing, competence & transformation, and Sanger sequencing. Proficient in executing complex laboratory protocols with precision.</p>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="500">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-pills" style="color:#fb923c; font-size:1.8rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Drug-Microbiome Interactions</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Investigating the intricate relationship between pharmaceutical compounds and the human gut microbiome. Exploring how gut flora metabolism affects drug efficacy and toxicity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <div class="section-badge">PROJECTS</div>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Hands-on projects spanning machine learning, image recognition, food safety, and cosmetic science.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="glass-card project-card reveal">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fa-solid fa-pills"></i></div>
+            <span class="project-badge">ML / BIOINFORMATICS</span>
+          </div>
+          <h3 class="project-title">Drug-Microbiome Interaction Prediction</h3>
+          <p class="project-description">Built a Machine Learning model to predict interactions between drugs and gut microbiome using Python. Achieved Top 9 recognition at department level for its innovation in personalized medicine research.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Machine Learning</span>
+            <span class="project-tag">Bioinformatics</span>
+            <span class="project-tag">Scikit-learn</span>
+            <span class="project-tag">Google Colab</span>
+          </div>
+          <div class="project-achievement">
+            <span class="project-achievement-icon">🏆</span>
+            <span>Top 9 Department Project • REC Chennai</span>
+          </div>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="150">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fa-solid fa-camera"></i></div>
+            <span class="project-badge">COMPUTER VISION</span>
+          </div>
+          <h3 class="project-title">Image-Based Breed Recognition System</h3>
+          <p class="project-description">Developed an image classification system to recognize and categorize animal breeds using deep learning. Submitted for Smart India Hackathon (SIH) in the Agriculture, FoodTech & Rural Development domain — shortlisted in Top 45 teams at REC.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Deep Learning</span>
+            <span class="project-tag">Image Classification</span>
+            <span class="project-tag">CNN</span>
+          </div>
+          <div class="project-achievement">
+            <span class="project-achievement-icon">🚀</span>
+            <span>SIH Internal — Top 45 in REC</span>
+          </div>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="300">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fa-solid fa-apple-whole"></i></div>
+            <span class="project-badge">MOBILE APP</span>
+          </div>
+          <h3 class="project-title">Food Expiry Date Detector</h3>
+          <p class="project-description">Designed a mobile application concept to scan product packaging and detect expiry dates using image processing. The app aims to reduce food waste and help consumers make safer purchasing decisions.</p>
+          <div class="project-tags">
+            <span class="project-tag">Image Processing</span>
+            <span class="project-tag">OCR</span>
+            <span class="project-tag">Mobile App Design</span>
+            <span class="project-tag">Food Safety</span>
+          </div>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="450">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fa-solid fa-leaf"></i></div>
+            <span class="project-badge">COSMETIC SCIENCE</span>
+          </div>
+          <h3 class="project-title">Cosmetics Formulation from Raphanus Sativus</h3>
+          <p class="project-description">Researched and formulated cosmetic products derived from Raphanus Sativus (radish) leaves, exploring their bioactive potential in skincare. Results presented as a scientific poster at the National Conference on Cosmetics & Cosmeceuticals, SRM University.</p>
+          <div class="project-tags">
+            <span class="project-tag">Cosmetic Formulation</span>
+            <span class="project-tag">Natural Products</span>
+            <span class="project-tag">Phytochemistry</span>
+            <span class="project-tag">Research</span>
+          </div>
+          <div class="project-achievement">
+            <span class="project-achievement-icon">🎤</span>
+            <span>National Conference Poster • SRM University</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+        <p class="section-subtitle">Diverse experience spanning laboratory training, editorial work, and industrial exposure.</p>
+      </div>
+
+      <div class="experience-timeline" style="max-width:900px;">
+        <div class="exp-item reveal">
+          <div class="exp-dot" style="background:none; border:2px solid var(--emerald-400); width:20px; height:20px; left:-2.7rem;"></div>
+          <div class="glass-card exp-card" style="padding: 2.5rem;">
+            <div class="exp-header" style="margin-bottom:1.5rem;">
+              <div class="exp-company" style="font-size:0.8rem; letter-spacing:0.1em;">SRT RAMACHANDRA INSTITUTE OF HIGHER EDUCATION & RESEARCH</div>
+              <h3 class="exp-title" style="font-size:1.4rem; color:white; margin:0.5rem 0;">Short-Term Training Program — Molecular Biology & Genomics</h3>
+              <div class="exp-duration" style="background:rgba(255,255,255,0.05); border:none;"><i class="fa-solid fa-calendar" style="color:#f87171;"></i> December 30, 2024 - January 13, 2025</div>
+            </div>
+            <p class="exp-description" style="font-size:0.95rem; margin-bottom:1.5rem;">Intensive hands-on training program focusing on molecular biology and genome techniques. Gained practical exposure to cutting-edge laboratory protocols used in research and diagnostics.</p>
+            <ul style="color:rgba(255,255,255,0.7); font-size:0.9rem; list-style:none; margin-bottom:2rem;">
+              <li style="margin-bottom:0.6rem; position:relative; padding-left:1.2rem;"><i class="fa-solid fa-chevron-right" style="position:absolute; left:0; top:4px; font-size:0.6rem; color:var(--emerald-400);"></i> Isolation and characterization of organisms</li>
+              <li style="margin-bottom:0.6rem; position:relative; padding-left:1.2rem;"><i class="fa-solid fa-chevron-right" style="position:absolute; left:0; top:4px; font-size:0.6rem; color:var(--emerald-400);"></i> DNA and plasmid isolation techniques</li>
+              <li style="margin-bottom:0.6rem; position:relative; padding-left:1.2rem;"><i class="fa-solid fa-chevron-right" style="position:absolute; left:0; top:4px; font-size:0.6rem; color:var(--emerald-400);"></i> Primer designing and PCR</li>
+              <li style="margin-bottom:0.6rem; position:relative; padding-left:1.2rem;"><i class="fa-solid fa-chevron-right" style="position:absolute; left:0; top:4px; font-size:0.6rem; color:var(--emerald-400);"></i> Competence, transformation, and Sanger sequencing</li>
+            </ul>
+            <div class="exp-skills">
+              <span class="exp-skill">PCR</span><span class="exp-skill">DNA Isolation</span><span class="exp-skill">Sanger Sequencing</span>
+              <span class="exp-skill">Primer Design</span><span class="exp-skill">Transformation</span><span class="exp-skill">Molecular Biology</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item reveal">
+          <div class="exp-dot" style="background:none; border:2px solid var(--emerald-400); width:20px; height:20px; left:-2.7rem;"></div>
+          <div class="glass-card exp-card" style="padding: 2.5rem;">
+            <div class="exp-header" style="margin-bottom:1.5rem;">
+              <div class="exp-company" style="font-size:0.8rem; letter-spacing:0.1em;">WINWITHMANJU</div>
+              <h3 class="exp-title" style="font-size:1.4rem; color:white; margin:0.5rem 0;">Editorial & Marketing Intern</h3>
+              <div class="exp-duration" style="background:rgba(255,255,255,0.05); border:none;"><i class="fa-solid fa-calendar" style="color:#f87171;"></i> July 2023</div>
+            </div>
+            <p class="exp-description" style="font-size:0.95rem; margin-bottom:1.5rem;">Worked on content creation and digital outreach strategies. Gained experience in science communication, audience engagement, and digital marketing for educational platforms.</p>
+            <div class="exp-skills">
+              <span class="exp-skill">Content Creation</span><span class="exp-skill">Digital Marketing</span>
+              <span class="exp-skill">Science Communication</span><span class="exp-skill">Editorial Writing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item reveal">
+          <div class="exp-dot" style="background:none; border:2px solid var(--emerald-400); width:20px; height:20px; left:-2.7rem;"></div>
+          <div class="glass-card exp-card" style="padding: 2.5rem;">
+            <div class="exp-header" style="margin-bottom:1.5rem;">
+              <div class="exp-company" style="font-size:0.8rem; letter-spacing:0.1em;">CENTRAL INSTITUTE OF PLASTIC ENGINEERING AND TECHNOLOGY (CIPET)</div>
+              <h3 class="exp-title" style="font-size:1.4rem; color:white; margin:0.5rem 0;">Industrial Training Program</h3>
+              <div class="exp-duration" style="background:rgba(255,255,255,0.05); border:none;"><i class="fa-solid fa-calendar" style="color:#f87171;"></i> February 2023 (9th - 15th)</div>
+            </div>
+            <p class="exp-description" style="font-size:0.95rem; margin-bottom:1.5rem;">The program provided a comprehensive understanding of plastic technology, including materials science, processing techniques, and industrial applications. Bridging engineering and material sciences.</p>
+            <div class="exp-skills">
+              <span class="exp-skill">Plastic Technology</span><span class="exp-skill">Materials Science</span>
+              <span class="exp-skill">Industrial Processes</span><span class="exp-skill">Engineering Principles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Section -->
+  <section id="publications">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Research <span class="gradient-text">Publications</span></h2>
+        <p class="section-subtitle">Peer-reviewed scientific contributions advancing the understanding of antimicrobial compounds from natural marine sources.</p>
+      </div>
+
+      <div class="glass-card publication-card reveal" style="max-width:900px; padding:3rem;">
+        <div class="pub-header" style="align-items:center;">
+          <div class="pub-icon" style="background:rgba(255,255,255,0.05); border:none; width:50px; height:50px;"><i class="fa-solid fa-file-alt" style="font-size:1.5rem; color:white;"></i></div>
+          <div class="pub-meta">
+            <div class="pub-type-badge" style="background:rgba(16, 185, 129, 0.1); border:none; color:var(--emerald-400); font-weight:600;">RESEARCH ARTICLE • IJRESM 2022</div>
+          </div>
+        </div>
+        
+        <h3 class="pub-title" style="font-size:1.6rem; color:white; margin-top:1rem; margin-bottom:0.5rem;">Isolation of Antibiotics from Marine Microflora</h3>
+        <div class="pub-journal" style="color:var(--emerald-400); margin-bottom:2rem; font-weight:500;">International Journal of Research in Engineering, Science and Management</div>
+        
+        <div class="pub-citation" style="border-left: 2px solid var(--emerald-400); background:rgba(255,255,255,0.03); padding:1.5rem; color:rgba(255,255,255,0.6); font-family:var(--font-mono); font-size:0.85rem; margin-bottom:2rem;">
+          Nuhaa, N. K. (2022). Isolation of Antibiotics from Marine Microflora. <i style="color:rgba(255,255,255,0.8);">International Journal of Research in Engineering, Science and Management</i>, 5(6), 232-238.
+          <br><br>
+          https://journal.ijresm.com/index.php/ijresm/article/view/2208
+        </div>
+        
+        <p class="pub-abstract" style="color:rgba(255,255,255,0.7); font-size:0.95rem; line-height:1.8; margin-bottom:2.5rem;">
+          This research paper investigates the isolation and characterization of antibiotic-producing microorganisms from marine environments. Marine microflora represent an untapped reservoir of novel bioactive compounds with potential to combat antimicrobial resistance (AMR) — one of the most pressing global health challenges. The study demonstrates the potential of marine ecosystems as a source of new antimicrobial agents.
+        </p>
+        
+        <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:2.5rem;">
+          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); padding:1rem 1.5rem; border-radius:12px; flex:1; min-width:150px;">
+            <div style="font-size:0.7rem; color:var(--emerald-400); letter-spacing:0.1em; font-weight:600; margin-bottom:0.5rem;">VOLUME</div>
+            <div style="font-weight:700; color:white;">Vol. 5, Issue 6</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); padding:1rem 1.5rem; border-radius:12px; flex:1; min-width:150px;">
+            <div style="font-size:0.7rem; color:var(--emerald-400); letter-spacing:0.1em; font-weight:600; margin-bottom:0.5rem;">PAGES</div>
+            <div style="font-weight:700; color:white;">232 - 238</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); padding:1rem 1.5rem; border-radius:12px; flex:1; min-width:150px;">
+            <div style="font-size:0.7rem; color:var(--emerald-400); letter-spacing:0.1em; font-weight:600; margin-bottom:0.5rem;">YEAR</div>
+            <div style="font-weight:700; color:white;">2022</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); padding:1rem 1.5rem; border-radius:12px; flex:1; min-width:150px;">
+            <div style="font-size:0.7rem; color:var(--emerald-400); letter-spacing:0.1em; font-weight:600; margin-bottom:0.5rem;">DOMAIN</div>
+            <div style="font-weight:700; color:white;">Marine Microbiology</div>
+          </div>
+        </div>
+        
+        <a href="https://journal.ijresm.com/index.php/ijresm/article/view/2208" target="_blank" class="pub-link" style="color:white; font-size:0.95rem;"><i class="fa-solid fa-square-arrow-up-right" style="color:var(--emerald-400);"></i> View Full Paper</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Skills <span class="gradient-text">Dashboard</span></h2>
+        <p class="section-subtitle">A blend of wet lab expertise, computational tools, and interpersonal skills for holistic scientific impact.</p>
+      </div>
+
+      <div class="skills-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+        
+        <div class="glass-card skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon" style="background:rgba(255,255,255,0.05); border:none; color:white;"><i class="fa-solid fa-flask"></i></div>
+            <h3 class="skill-category-title" style="font-size:1.1rem;">Laboratory Skills</h3>
+          </div>
+          <div class="skills-list" style="margin-top:2rem;">
+            <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Basic Microbiology Techniques</span><span class="skill-level" style="color:var(--emerald-400);">Proficient</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 85%;"></div></div></div>
+            <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Antibiotic Isolation</span><span class="skill-level" style="color:var(--emerald-400);">Proficient</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 85%;"></div></div></div>
+            <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">DNA & Plasmid Isolation</span><span class="skill-level" style="color:var(--emerald-400);">Trained</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 70%;"></div></div></div>
+            <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">PCR & Gel Electrophoresis</span><span class="skill-level" style="color:var(--emerald-400);">Trained</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 70%;"></div></div></div>
+            <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Sanger Sequencing</span><span class="skill-level" style="color:var(--emerald-400);">Trained</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 70%;"></div></div></div>
+            <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Cosmetic Formulation</span><span class="skill-level" style="color:var(--emerald-400);">Developing</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 50%;"></div></div></div>
+          </div>
+        </div>
+        
+        <div class="glass-card skill-category reveal" data-delay="150" style="display:flex; flex-direction:column; justify-content:space-between;">
+          <div>
+            <div class="skill-category-header">
+              <div class="skill-category-icon" style="background:rgba(255,255,255,0.05); border:none; color:white;"><i class="fa-solid fa-laptop-code"></i></div>
+              <h3 class="skill-category-title" style="font-size:1.1rem;">Computational Skills</h3>
+            </div>
+            <div class="skills-list" style="margin-top:2rem;">
+              <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Python</span><span class="skill-level" style="color:var(--emerald-400);">Basic</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 60%;"></div></div></div>
+              <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Machine Learning</span><span class="skill-level" style="color:var(--emerald-400);">Introductory</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 50%;"></div></div></div>
+              <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Bioinformatics</span><span class="skill-level" style="color:var(--emerald-400);">Introductory</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 50%;"></div></div></div>
+              <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Google Colab</span><span class="skill-level" style="color:var(--emerald-400);">Comfortable</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 75%;"></div></div></div>
+              <div class="skill-item"><div class="skill-item-header"><span class="skill-name" style="color:white; font-weight:600;">Data Analysis</span><span class="skill-level" style="color:var(--emerald-400);">Developing</span></div><div class="skill-bar-bg"><div class="skill-bar-fill animated" style="width: 40%;"></div></div></div>
+            </div>
+          </div>
+          
+          <div style="margin-top: 3rem; background:rgba(255,255,255,0.03); padding:1.5rem; border-radius:16px;">
+            <div class="skill-category-header" style="margin-bottom:1rem;">
+              <div class="skill-category-icon" style="width:30px; height:30px; font-size:0.8rem; background:none; border:none; color:#fbbf24;"><i class="fa-solid fa-star"></i></div>
+              <h3 class="skill-category-title" style="font-size:1rem;">Professional Skills</h3>
+            </div>
+            <div class="skill-pills" style="gap:0.8rem;">
+              <span class="skill-pill" style="background:rgba(255,255,255,0.05); border:none;"><i class="fa-solid fa-microphone" style="color:rgba(255,255,255,0.5);"></i> Public Speaking</span>
+              <span class="skill-pill" style="background:rgba(255,255,255,0.05); border:none;"><i class="fa-solid fa-user-group" style="color:rgba(255,255,255,0.5);"></i> Leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-category reveal" data-delay="300">
+          <div class="skill-category-header">
+            <div class="skill-category-icon" style="background:rgba(255,255,255,0.05); border:none; color:white;"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 class="skill-category-title" style="font-size:1.1rem;">Research Skills</h3>
+          </div>
+          <div class="skill-pills" style="display:flex; flex-direction:column; gap:1rem; margin-top:2rem;">
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-file-lines" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Scientific Writing</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-book-open" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Literature Review</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-chart-simple" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Data Interpretation</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-vial" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Experimental Design</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-clipboard-list" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Lab Documentation</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-image" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Poster Presentation</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-users" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Conference Participation</span>
+            <span class="skill-pill" style="justify-content:flex-start; padding:0.8rem 1.2rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05); font-size:0.9rem;"><i class="fa-solid fa-pen-nib" style="margin-right:10px; color:rgba(255,255,255,0.5);"></i> Research Reporting</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <div class="section-badge">ACHIEVEMENTS</div>
+        <h2 class="section-title">Milestones & <span class="gradient-text">Awards</span></h2>
+        <p class="section-subtitle">Recognition earned through research excellence, innovation, and scientific contributions.</p>
+      </div>
+
+      <div class="projects-grid" style="margin-bottom: 6rem;">
+        <div class="glass-card project-card reveal">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-medal" style="color:#fbbf24; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Top 9 Department Project</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem; margin-bottom:1.5rem;">Machine Learning model for Drug-Microbiome Interaction Prediction was selected among the Top 9 projects at the department level — recognizing its innovation and potential in personalized medicine.</p>
+          <div class="project-badge" style="display:inline-flex; align-items:center; gap:5px; background:rgba(16, 185, 129, 0.1); border:none;"><i class="fa-solid fa-trophy" style="color:#fbbf24;"></i> Top 9 / Department</div>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="150">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-rocket" style="color:white; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Smart India Hackathon — Internal Round</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem; margin-bottom:1.5rem;">Shortlisted among the Top 45 teams in REC in the SIH Internal Hackathon for the Image-based Breed Recognition project in the Agriculture, FoodTech & Rural Development domain.</p>
+          <div class="project-badge" style="display:inline-flex; align-items:center; gap:5px; background:rgba(16, 185, 129, 0.1); border:none;"><i class="fa-solid fa-bullseye" style="color:#f87171;"></i> Top 45 in REC</div>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="300">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-file-alt" style="color:white; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">Peer-Reviewed Research Publication</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem; margin-bottom:1.5rem;">Published research paper "Isolation of Antibiotics from Marine Microflora" in IJRESM (International Journal of Research in Engineering, Science and Management), Vol. 5(6), pages 232-238, 2022.</p>
+          <div class="project-badge" style="display:inline-flex; align-items:center; gap:5px; background:rgba(16, 185, 129, 0.1); border:none;"><i class="fa-solid fa-book" style="color:var(--emerald-400);"></i> IJRESM, 2022</div>
+        </div>
+
+        <div class="glass-card project-card reveal">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-microphone" style="color:#cbd5e1; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:1rem;">National Conference Poster Presentation</h3>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Presented a scientific poster at SRM University's National Conference on Cosmetics & Cosmeceuticals, showcasing research on the formulation of cosmetics from Raphanus Sativus leaves.</p>
+        </div>
+      </div>
+
+      <div class="section-header reveal">
+        <div class="section-badge">LEADERSHIP</div>
+        <h2 class="section-title">Leadership & <span class="gradient-text">Involvement</span></h2>
+        <p class="section-subtitle">Contributing beyond the laboratory — communicating science, leading teams, and creating impact.</p>
+      </div>
+
+      <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+        <div class="glass-card project-card reveal">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-pen-nib" style="color:#fbbf24; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:0.5rem;">Editorial & Marketing Leadership</h3>
+          <div style="color:var(--teal-400); font-size:0.85rem; font-weight:600; margin-bottom:1.5rem;">WinwithManju</div>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Led content creation initiatives and digital outreach strategies. Developed skills in strategic communication, audience engagement, and editorial leadership.</p>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="150">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-microphone" style="color:white; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:0.5rem;">Science Communication & Presentation</h3>
+          <div style="color:var(--teal-400); font-size:0.85rem; font-weight:600; margin-bottom:1.5rem;">National Conference • SRM University</div>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Represented college at a national-level scientific conference, demonstrating ability to communicate complex research findings to diverse scientific audiences.</p>
+        </div>
+
+        <div class="glass-card project-card reveal" data-delay="300">
+          <div class="project-icon" style="margin-bottom:1.5rem; background:none; border:none; padding:0; height:auto; justify-content:flex-start;"><i class="fa-solid fa-rocket" style="color:white; font-size:2rem;"></i></div>
+          <h3 class="project-title" style="font-size:1.2rem; margin-bottom:0.5rem;">Hackathon Participant</h3>
+          <div style="color:var(--teal-400); font-size:0.85rem; font-weight:600; margin-bottom:1.5rem;">Smart India Hackathon (SIH)</div>
+          <p class="project-description" style="color:rgba(255,255,255,0.6); font-size:0.9rem;">Contributed to a hackathon team shortlisted in the Top 45 within REC. Worked collaboratively under pressure to develop a breed recognition solution for the Agriculture & FoodTech domain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-header reveal" style="margin-bottom: 3rem;">
+        <div class="section-badge">CONTACT</div>
+      </div>
+
+      <div class="contact-grid" style="display:grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items:center;">
+        <div class="contact-left reveal">
+          <div style="display:flex; align-items:center; gap: 1.5rem; margin-bottom: 2.5rem;">
+            <img src="profile.jpg" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 2px solid var(--emerald-400);">
+            <div>
+              <div style="font-weight: 700; font-size: 1.1rem; color:white;">Khadeejah Nuhaa</div>
+              <div style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top:0.2rem;">B.Tech Biotechnology • REC Chennai</div>
+            </div>
+          </div>
+          
+          <h2 class="section-title" style="margin-bottom: 1.5rem;">Ready to <span class="gradient-text">Collaborate?</span></h2>
+          <p class="contact-description" style="font-size:0.95rem; line-height:1.7; color:rgba(255,255,255,0.6); margin-bottom:3rem;">
+            Whether you're a professor looking for a motivated research student, a company seeking a biotech intern, or a fellow researcher interested in collaboration — I'd love to hear from you.
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:1rem;">
+            <div class="glass-card" style="padding:1.2rem 1.5rem; display:flex; align-items:center; gap:1.5rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05);">
+              <div style="width:40px; height:40px; display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.05); border-radius:10px;"><i class="fa-solid fa-envelope" style="color:var(--emerald-400);"></i></div>
+              <div>
+                <div style="font-size:0.7rem; color:rgba(255,255,255,0.4); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.3rem;">EMAIL</div>
+                <div style="font-size:0.95rem; color:white; font-weight:500;">khadeejahnuhaa.n@gmail.com</div>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:1.2rem 1.5rem; display:flex; align-items:center; gap:1.5rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05);">
+              <div style="width:40px; height:40px; display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.05); border-radius:10px;"><i class="fa-brands fa-linkedin-in" style="color:var(--emerald-400);"></i></div>
+              <div>
+                <div style="font-size:0.7rem; color:rgba(255,255,255,0.4); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.3rem;">LINKEDIN</div>
+                <div style="font-size:0.95rem; color:white; font-weight:500;">linkedin.com/in/khadeejahnuhaa</div>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:1.2rem 1.5rem; display:flex; align-items:center; gap:1.5rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05);">
+              <div style="width:40px; height:40px; display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.05); border-radius:10px;"><i class="fa-solid fa-mobile-screen" style="color:var(--emerald-400);"></i></div>
+              <div>
+                <div style="font-size:0.7rem; color:rgba(255,255,255,0.4); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.3rem;">PHONE</div>
+                <div style="font-size:0.95rem; color:white; font-weight:500;">+91 7418601274</div>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:1.2rem 1.5rem; display:flex; align-items:center; gap:1.5rem; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.05);">
+              <div style="width:40px; height:40px; display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.05); border-radius:10px;"><i class="fa-solid fa-location-dot" style="color:var(--emerald-400);"></i></div>
+              <div>
+                <div style="font-size:0.7rem; color:rgba(255,255,255,0.4); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.3rem;">LOCATION</div>
+                <div style="font-size:0.95rem; color:white; font-weight:500;">Chennai, Tamil Nadu, India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card contact-form reveal-right" style="padding: 3rem; background:rgba(255,255,255,0.02);">
+          <form onsubmit="event.preventDefault(); alert('Message sent!');">
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:1.5rem; margin-bottom:1.5rem;">
+              <div>
+                <label style="display:block; font-size:0.75rem; color:var(--emerald-400); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.8rem; font-weight:600;">YOUR NAME</label>
+                <input type="text" placeholder="Dr. Jane Smith" style="width:100%; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:1rem; color:white; font-family:var(--font-sans); outline:none; transition:var(--transition);">
+              </div>
+              <div>
+                <label style="display:block; font-size:0.75rem; color:var(--emerald-400); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.8rem; font-weight:600;">EMAIL</label>
+                <input type="email" placeholder="jane@university.edu" style="width:100%; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:1rem; color:white; font-family:var(--font-sans); outline:none; transition:var(--transition);">
+              </div>
+            </div>
+            <div style="margin-bottom:1.5rem;">
+              <label style="display:block; font-size:0.75rem; color:var(--emerald-400); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.8rem; font-weight:600;">SUBJECT</label>
+              <input type="text" placeholder="Research Internship / Collaboration / Higher Studies" style="width:100%; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:1rem; color:white; font-family:var(--font-sans); outline:none; transition:var(--transition);">
+            </div>
+            <div style="margin-bottom:2rem;">
+              <label style="display:block; font-size:0.75rem; color:var(--emerald-400); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.8rem; font-weight:600;">MESSAGE</label>
+              <textarea rows="5" placeholder="Tell me about the opportunity, research program, or collaboration you have in mind..." style="width:100%; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:1rem; color:white; font-family:var(--font-sans); outline:none; transition:var(--transition); resize:vertical;"></textarea>
+            </div>
+            <button type="submit" style="width:100%; background:linear-gradient(135deg, var(--emerald-500), var(--teal-500)); color:white; border:none; border-radius:12px; padding:1.2rem; font-weight:700; font-size:1rem; cursor:pointer; transition:var(--transition); box-shadow:0 10px 25px rgba(16, 185, 129, 0.2);">Send Message &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="text-align:center; padding: 3rem 0; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 4rem;">
+    <div class="footer-text" style="color:rgba(255,255,255,0.5); font-size:0.85rem;">
+      Designed & Built for <span style="color:var(--emerald-400); font-weight:600;">Khadeejah Nuhaa</span> &copy; 2026
+    </div>
+  </footer>
+
+  <!-- tsParticles Library -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
